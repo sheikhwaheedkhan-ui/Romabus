@@ -205,7 +205,7 @@
           <!-- Fiume Tevere stilizzato -->
           <path d="M160 0 C 170 80, 120 120, 180 180 C 220 220, 170 270, 210 320" fill="none" stroke="#0EA5E9" stroke-opacity="0.35" stroke-width="18" stroke-linecap="round"/>
           <!-- Tracciato ad anello Linea Rossa -->
-          <path d="M105 110 Q 200 60, 320 90 T 490 190 Q 430 270, 270 255 T 105 110" fill="none" stroke="#DC2626" stroke-width="6" stroke-dasharray="10 6" stroke-linecap="round"/>
+          <path d="M500 80 L520 155 L450 222 L320 265 L330 185 L105 110 L245 60 L375 90 Z" fill="none" stroke="#DC2626" stroke-width="6" stroke-dasharray="10 6" stroke-linecap="round"/>
           <!-- Marcatori fermate (gestiti via JS) -->
           <g id="map-pins"></g>
         </svg>
@@ -431,11 +431,14 @@
 
     // Fermate interattive Roma
     const ROME_STOPS = [
-      { id: 1, name: 'Colosseo', x: 470, y: 195, first: '09:00', last: '19:00', freq: '15 min', highlight: 'Anfiteatro Flavio, Foro Romano e Arco di Costantino.' },
-      { id: 2, name: 'Vaticano', x: 105, y: 110, first: '09:15', last: '18:45', freq: '15 min', highlight: 'Piazza San Pietro, Musei Vaticani e Castel Sant’Angelo.' },
-      { id: 3, name: 'Fontana di Trevi', x: 320, y: 100, first: '09:05', last: '19:05', freq: '15 min', highlight: 'La fontana barocca più famosa al mondo e Via del Corso.' },
-      { id: 4, name: 'Piazza di Spagna', x: 255, y: 72, first: '09:10', last: '18:55', freq: '15 min', highlight: 'Scalinata di Trinità dei Monti e boutique di Via Condotti.' },
-      { id: 5, name: 'Circo Massimo', x: 300, y: 252, first: '09:20', last: '18:50', freq: '15 min', highlight: 'Vista panoramica sul Palatino e Bocca della Verità.' }
+      { id: 1, name: 'Termini', x: 500, y: 80, first: '08:45', last: '18:45', freq: '15 min', highlight: 'Stazione centrale, Museo Nazionale Romano e Terme di Diocleziano.' },
+      { id: 2, name: 'S. Maria Maggiore', x: 520, y: 155, first: '08:50', last: '18:50', freq: '15 min', highlight: 'Basilica di Santa Maria Maggiore e Rione Monti.' },
+      { id: 3, name: 'Colosseo', x: 450, y: 222, first: '09:00', last: '19:00', freq: '15 min', highlight: 'Anfiteatro Flavio, Foro Romano e Arco di Costantino.' },
+      { id: 4, name: 'Circo Massimo', x: 320, y: 265, first: '09:05', last: '19:05', freq: '15 min', highlight: 'Vista panoramica sul Palatino e Bocca della Verità.' },
+      { id: 5, name: 'Piazza Venezia', x: 330, y: 185, first: '09:10', last: '19:10', freq: '15 min', highlight: 'Altare della Patria e Fori Imperiali.' },
+      { id: 6, name: 'Vaticano', x: 105, y: 110, first: '09:20', last: '19:20', freq: '15 min', highlight: 'Piazza San Pietro, Musei Vaticani e Castel Sant’Angelo.' },
+      { id: 7, name: 'Piazza di Spagna', x: 245, y: 60, first: '09:25', last: '19:25', freq: '15 min', highlight: 'Scalinata di Trinità dei Monti e boutique di Via Condotti.' },
+      { id: 8, name: 'Barberini - Trevi', x: 375, y: 90, first: '09:30', last: '19:30', freq: '15 min', highlight: 'Piazza Barberini, Fontana del Tritone e Fontana di Trevi.' }
     ];
 
     // Traduzioni essenziali simulate
